@@ -60,6 +60,7 @@ Hướng dẫn chi tiết tại:
 ---
 
 ## 📁 Cấu trúc repo
+
 cloudstack-lab/
 │── README.md
 │── diagrams/
