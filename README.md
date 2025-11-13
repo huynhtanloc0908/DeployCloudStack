@@ -60,10 +60,6 @@ Hướng dẫn chi tiết tại:
 ---
 
 ## 📁 Cấu trúc repo
-
-
-
-
 cloudstack-lab/
 │── README.md
 │── diagrams/
@@ -80,6 +76,13 @@ cloudstack-lab/
 ├── setup-nfs.sh
 ├── prepare-kvm.sh
 └── cloudstack-install.sh
+
+
+
+
+
+
+
 
 
 ---
