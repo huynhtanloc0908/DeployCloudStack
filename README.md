@@ -60,4 +60,50 @@ Hướng dẫn chi tiết tại:
 ---
 
 ## 📁 Cấu trúc repo
+cloudstack-lab/
+│── README.md
+│── diagrams/
+│ └── architecture.png
+│── notes/
+│ ├── install-cloudstack.md
+│ ├── install-kvm.md
+│ └── setup-nfs.md
+│── configs/
+│ ├── nfs.exports.txt
+│ ├── kvm-networking.md
+│ └── cloudstack-global-setting.md
+│── scripts/
+├── setup-nfs.sh
+├── prepare-kvm.sh
+└── cloudstack-install.sh
 
+
+---
+
+## 📊 Kết quả đạt được
+- Hoàn thành triển khai CloudStack 3 node hoạt động ổn định.  
+- Hiểu kiến trúc Zone – Pod – Cluster – Host – Storage của CloudStack.  
+- Tạo và quản lý VM qua CloudStack UI.  
+- Hiểu cơ chế hoạt động của KVM, bridge network và NFS storage.  
+- Tăng kiến thức nền tảng về cloud và virtualization – phù hợp cho hướng DevOps/Cloud Engineer.
+
+---
+
+## 🎯 Kiến thức rút ra
+- Kiến trúc private cloud và quy trình orchestration VM  
+- Hoạt động của hypervisor KVM  
+- Cách CloudStack điều phối System VM, Template, Snapshot  
+- Mô hình hóa hạ tầng thật trên môi trường tự học
+
+---
+
+## 👤 Tác giả
+**Huỳnh Tấn Lộc**  
+Sinh viên UIT – ĐHQG TP.HCM  
+Định hướng DevOps / Cloud Engineer
+
+---
+
+## 📘 Tham khảo
+- https://cloudstack.apache.org/  
+- https://docs.cloudstack.apache.org/  
